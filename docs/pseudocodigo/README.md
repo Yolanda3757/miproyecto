@@ -14,3 +14,10 @@ En este proyecto quise empezar con el pseudocódigo, ya que nos permite tener en
 * `editar_tarea`: Actualización de datos de una tarea existente.
 * `eliminar_tarea`: Eliminación de tareas por identificador.
 * `cambiar_estado`: Alternancia entre estado pendiente y completada.
+## Estructura de módulos
+* `menu_principal`: Controla el flujo general y las opciones del usuario *(en progreso)*.
+* [`crear_tarea`](./crear_tarea.md): Registro de nuevas tareas con título, descripción y estado inicial.
+* [`listar_tareas`](./listar_tareas.md): Consulta y visualización de tareas registradas.
+* `editar_tarea`: Actualización de datos de una tarea existente *(pendiente)*.
+* `eliminar_tarea`: Eliminación de tareas por identificador *(pendiente)*.
+* `cambiar_estado`: Alternancia entre estado pendiente y completada *(pendiente)*.
