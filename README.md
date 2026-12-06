@@ -43,3 +43,9 @@ Genera tareas con títulos y descripciones aleatorias cada vez que se ejecuta.
 Se conecta al endpoint Flask en http://127.0.0.1:5000/tareas.
 
 Inserta las tareas directamente en la base de datos, visibles luego en el frontend (index.html).
+
+## 🧠 Lógica y Diseño (Pseudocódigo)
+
+Antes de implementar las funcionalidades en código, se diseñó y validó la lógica de cada operación mediante pseudocódigo en PSeInt. Puedes consultar la documentación completa y cada módulo en el siguiente enlace:
+
+* [Ver documentación de pseudocódigo](./docs/pseudocodigo/README.md)
